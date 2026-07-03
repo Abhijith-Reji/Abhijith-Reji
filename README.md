@@ -64,12 +64,6 @@ I am a versatile and results-driven **Software Engineer** with over 3 years of e
 
 ---
 
-## 📊 GitHub Stats
-
-![Abhijith's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Abhijith-Reji&theme=tokyonight)
-
----
-
 ## 📫 Connect With Me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhijithreji.dev@gmail.com)
