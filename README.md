@@ -1,7 +1,7 @@
 # Hi there, I'm Abhijith Reji! 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Engineer+(3%2B+YOE);Full-Stack+Web+%26+Mobile+Dev;.NET,+Angular+%26+Flutter;Building+Scalable+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer+(3%2B+YOE);Full-Stack+Web+%26+Mobile+Dev;.NET,+Angular+%26+Flutter;Building+Scalable+Applications" alt="Typing SVG" />
 </div>
 
 I am a versatile and results-driven **Software Engineer** with over 3 years of experience building scalable applications across web, mobile, and desktop platforms. I specialize in developing clean, maintainable software using modern frameworks, cloud-based architectures, and robust design patterns.
